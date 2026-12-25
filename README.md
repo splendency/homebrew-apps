@@ -3,7 +3,7 @@
 [Prestel](https://prestel.app/) is a native macOS terminal with sidebar tabs and a built-in Git review panel.
 
 ```sh
-brew install willisesquivel/tap/prestel
+brew install splendency/apps/prestel
 ```
 
 Needs macOS 15 or later. Prestel updates itself, so you don't need `brew upgrade` for it.
@@ -11,7 +11,7 @@ Needs macOS 15 or later. Prestel updates itself, so you don't need `brew upgrade
 To remove Prestel along with its settings and saved windows:
 
 ```sh
-brew uninstall --zap willisesquivel/tap/prestel
+brew uninstall --zap splendency/apps/prestel
 ```
 
 The app's source and issues are at [willisesquivel/prestel](https://github.com/willisesquivel/prestel).
