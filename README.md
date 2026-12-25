@@ -14,4 +14,4 @@ To remove Prestel along with its settings and saved windows:
 brew uninstall --zap splendency/apps/prestel
 ```
 
-The app's source and issues are at [willisesquivel/prestel](https://github.com/willisesquivel/prestel).
+The app's source and issues are at [splendency/prestel](https://github.com/splendency/prestel).

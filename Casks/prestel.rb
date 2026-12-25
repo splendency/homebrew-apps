@@ -2,7 +2,7 @@ cask "prestel" do
   version "0.2"
   sha256 "ea0443d7cf45523f0b0d871635ae87eb4be1c66ae9d5e65203637974fa34803f"
 
-  url "https://github.com/willisesquivel/prestel/releases/download/v#{version}/Prestel-#{version}.dmg"
+  url "https://github.com/splendency/prestel/releases/download/v#{version}/Prestel-#{version}.dmg"
   name "Prestel"
   desc "Terminal with sidebar tabs and a built-in Git review panel"
   homepage "https://prestel.app/"
